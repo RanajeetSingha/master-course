@@ -767,7 +767,7 @@ const CheckoutModal = ({ isOpen, onClose }: { isOpen: boolean, onClose: () => vo
       const formData = new FormData();
       formData.append("Name", `${firstName} ${lastName}`);
       formData.append("Email", email);
-      formData.append("Screenshot", screenshot);
+      formData.append("attachment", screenshot, screenshot.name || "payment-screenshot.png");
       formData.append("_subject", "New Course Purchase Request!");
       formData.append("_captcha", "false");
 
