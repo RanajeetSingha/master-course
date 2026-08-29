@@ -771,12 +771,10 @@ const CheckoutModal = ({ isOpen, onClose }: { isOpen: boolean, onClose: () => vo
       formData.append("_subject", "New Course Purchase Request!");
       formData.append("_captcha", "false");
 
-      await fetch("https://formsubmit.co/ajax/ranajeetsingha17@gmail.com", {
+      await fetch("https://formsubmit.co/ranajeetsingha17@gmail.com", {
         method: "POST",
         body: formData,
-        headers: {
-          'Accept': 'application/json'
-        }
+        mode: "no-cors"
       });
       
       setStep(2);
