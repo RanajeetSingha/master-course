@@ -14,9 +14,9 @@ import {
   Server, 
   Star, 
   X,
-  CreditCard,
+
   Smartphone,
-  ChevronRight,
+
   ChevronDown,
   FileText,
   Target,
@@ -28,7 +28,7 @@ import {
   Upload,
   Mail,
   Copy,
-  ImageIcon,
+
   HelpCircle,
   Clock
 } from "lucide-react";
